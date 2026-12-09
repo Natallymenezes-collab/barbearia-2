@@ -1,0 +1,86 @@
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111;
+    color:white;
+    fon-family: Arial, sans-serief;
+    text-align: center;
+}
+
+header {
+    background: #080808;
+    padding: 25xp;
+    border-bottom: 2xp solid gold;
+}
+header h1 {
+    color: gold;
+    margin-bottom: 15xp;
+}
+
+nav a {
+    color: white;
+    text-decoration: nome;
+    margin: 10xp;
+}
+
+.inicio {
+    padding: 100xp 20xp;
+    background: linear-gradient(#0009, #0009),
+
+    url("https: //images .unsplash .com/photo -1503951914875-452162b0f3f1");
+    background-size: cover;
+    background-position: center;
+}
+
+.inicio h2 {
+    font-size: 35px;
+    color: gold;
+    margin-bottom: 15px;
+
+}
+
+.botao {
+    display: inline-block;
+    background: gold;
+    color:black;
+    padding: 15px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    font-weight:bold;
+    border-radius: 5xp;
+}
+
+section {
+    padding: 60 px 20px;
+}
+
+section h2 {
+    color: gold;
+    margin-bottom: 25px;
+}
+
+.servico {
+    background: #222;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 350px;
+    border-radius: 10px;
+}
+
+.servico p {
+    color: gold;
+    margin-top: 10px;
+}
+
+footer {
+    background: black;
+    padding: 20px;
+}
+
